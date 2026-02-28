@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which bun && bun --version)",
+      "Bash(which cargo && cargo --version && which rustc && rustc --version)",
+      "Bash(which npm && npm --version && which npx && npx --version)",
+      "Bash(npm install 2>&1)",
+      "Bash(npm run build 2>&1)",
+      "Bash(npm run tauri dev 2>&1)",
+      "Bash(pkill -f \"excaliapp\" 2>/dev/null; pkill -f \"tauri dev\" 2>/dev/null; sleep 1 && npm run tauri dev 2>&1)",
+      "Bash(pkill -f \"target/debug/excaliapp\" 2>/dev/null; pkill -f \"tauri dev\" 2>/dev/null; sleep 1 && npm run tauri dev 2>&1)",
+      "Bash(pkill -f \"target/debug/excaliapp\" 2>/dev/null; pkill -f \"tauri dev\" 2>/dev/null; sleep 1)",
+      "Bash(npm run tauri build 2>&1)",
+      "Bash(open /Users/kris/claude-projects/tauri/excaliapp/src-tauri/target/release/bundle/macos/ExcaliApp.app)",
+      "Bash(gh auth status 2>&1 | head -5)",
+      "Bash(git init && git config user.email \"kris.zhanglf@gmail.com\" && git config user.name \"Kris\")",
+      "Bash(cat > /Users/kris/claude-projects/tauri/excaliapp/.gitignore << 'EOF'\n# Dependencies\nnode_modules/\n\n# Build output\ndist/\n\n# Tauri build artifacts\nsrc-tauri/target/\n\n# Environment\n.env\n.env.local\n\n# macOS\n.DS_Store\n\n# IDE\n.vscode/\n.idea/\nEOF)",
+      "Bash(git add . && git status)"
+    ]
+  }
+}
